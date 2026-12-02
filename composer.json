@@ -1,0 +1,14 @@
+{
+  "name": "kelleyoconnor/bolt-ledger",
+  "description": "Fractional-yardage bolt inventory and quilt kit allocation engine in PHP 8.4 and MySQL.",
+  "type": "project",
+  "require": {
+    "php": "^8.4",
+    "ext-pdo": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "BoltLedger\\": "src/"
+    }
+  }
+}
